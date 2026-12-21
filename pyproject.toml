@@ -94,7 +94,7 @@ requires = [
     # setup tools scm - this comment reduces conflicts in dependabot PRs
     'setuptools_scm[toml] >= 7.1,< 9.3',
     # wheel - this comment reduces conflicts in dependabot PRs
-    'wheel >= 0.38.4,< 0.47.0',
+    'wheel >= 0.48.0,< 0.49.0',
 ]
 
 [tool.distutils.bdist_wheel]
